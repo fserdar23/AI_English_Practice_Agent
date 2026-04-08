@@ -1,0 +1,17 @@
+# API Anahtarlarını içeren dosya
+.env
+
+# Python sanal ortam dosyaları
+venv/
+.venv/
+__pycache__/
+
+# Geçici ses dosyaları
+*.wav
+*.mp3
+gecici_ses.wav
+ogretmen_yaniti.mp3
+
+# Mac/Windows sistem dosyaları
+.DS_Store
+Thumbs.db

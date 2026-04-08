@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langgraph
+python-dotenv
+openai
+SpeechRecognition
+edge-tts
+pydantic
